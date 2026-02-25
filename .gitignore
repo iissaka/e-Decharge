@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Local runtime data
+documents/
+signatures.db
+*.db
+
+# Environment
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
